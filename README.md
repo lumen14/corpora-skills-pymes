@@ -20,12 +20,9 @@ Las skills son módulos que extienden las capacidades de Claude. Una vez instala
 
 ## Cómo instalarlas
 
-### Opción 1 — Para usar en Claude.ai (más fácil)
-
 1. **Hacé click en la skill que querés instalar** (en la tabla de arriba)
 2. Cuando se abra el archivo, hacé click en el botón **"Download raw file"** (ícono de descarga arriba a la derecha)
 3. En Claude.ai, andá a **Settings → Capabilities → Skills**
 4. Click en **Upload skill** y subí el archivo `.md` que descargaste
 5. La skill queda activa para todas tus conversaciones
 
-### Opción 2 — Para Claude Code
